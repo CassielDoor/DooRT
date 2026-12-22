@@ -4,13 +4,13 @@
 
 **用 C++ 编写, 面向 Cortex-M 的抢占式实时操作系统内核**
 
-> *LBBDOOR 开发 - 2026-08-31 - V0.1*
+> *CassielDoor 开发 - 2026-08-31 - V0.1*
 >
 > 用 C 的简洁对外, 用 C++ 的工程实现. 静态内存, 无动态分配, 句柄安全, 增量紧缩.
 
 [![Language](https://img.shields.io/badge/Language-C%2B%2B%20%2F%20C-blue.svg)](#)
 [![Arch](https://img.shields.io/badge/Arch-Cortex--M-orange.svg)](#)
-[![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey.svg)](#)
+[![License](https://img.shields.io/badge/License-MITNA--1.0-orange.svg)](./LICENSE)
 [![Version](https://img.shields.io/badge/Version-V0.1-green.svg)](#)
 [![Scheduler](https://img.shields.io/badge/Scheduler-Bitmap%20%2B%20PendSV-9cf.svg)](#)
 [![Memory](https://img.shields.io/badge/Memory-Handle%20%2B%20Incremental%20Compaction-success.svg)](#)
@@ -740,7 +740,7 @@ void dLog(const char *fmt, ...) {
 
 **DooRT, 用 C++ 构建的 Cortex-M 实时内核**
 
-*© LBBDOOR - 2026-07 - V0.1*
+*© CassielDoor - 2026-07 - V0.1*
 
 🚪 *Keep the door open for real-time.*
 
